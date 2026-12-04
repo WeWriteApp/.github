@@ -1,5 +1,12 @@
 # Contributing to WeWriteApp/.github
 
+## Owner changes
+
+Jamie Gray's own code changes do not need a pull request or an approval. Work an agent does for him counts as his.
+
+An external contributor, anyone who is not Jamie, needs a pull request and Jamie's approval before the change is merged.
+
+
 This repository holds the WeWrite organization's community health files. It has no app code. The two files that matter most are the organization readme (`README.md`) and the profile readme shown on the [WeWriteApp organization page](https://github.com/WeWriteApp) (`profile/README.md`).
 
 ## Setup
